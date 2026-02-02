@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|c:\\users\\poder\\documents\\programacao\\desafio-dti-professoraluno\\backend\\sistemadenotas\\sistemadenotas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|solutionrelative:sistemadenotas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|c:\\users\\poder\\documents\\programacao\\desafio-dti-professoraluno\\backend\\sistemadenotas\\sistemadenotas\\extensions\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|solutionrelative:sistemadenotas\\extensions\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|c:\\users\\poder\\documents\\programacao\\desafio-dti-professoraluno\\backend\\sistemadenotas\\sistemadenotas\\services\\alunoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|solutionrelative:sistemadenotas\\services\\alunoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|c:\\users\\poder\\documents\\programacao\\desafio-dti-professoraluno\\backend\\sistemadenotas\\sistemadenotas\\controllers\\alunoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|solutionrelative:sistemadenotas\\controllers\\alunoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|c:\\users\\poder\\documents\\programacao\\desafio-dti-professoraluno\\backend\\sistemadenotas\\sistemadenotas\\services\\ialunoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|solutionrelative:sistemadenotas\\services\\ialunoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|c:\\users\\poder\\documents\\programacao\\desafio-dti-professoraluno\\backend\\sistemadenotas\\sistemadenotas\\models\\dto\\relatorioresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|solutionrelative:sistemadenotas\\models\\dto\\relatorioresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|c:\\users\\poder\\documents\\programacao\\desafio-dti-professoraluno\\backend\\sistemadenotas\\sistemadenotas\\data\\aplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|solutionrelative:sistemadenotas\\data\\aplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|c:\\users\\poder\\documents\\programacao\\desafio-dti-professoraluno\\backend\\sistemadenotas\\sistemadenotas\\models\\entities\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|solutionrelative:sistemadenotas\\models\\entities\\nota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|c:\\users\\poder\\documents\\programacao\\desafio-dti-professoraluno\\backend\\sistemadenotas\\sistemadenotas\\models\\entities\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B0CFB33-E51E-435B-89FA-D8D906055CA5}|SistemadeNotas\\SistemadeNotas.csproj|solutionrelative:sistemadenotas\\models\\entities\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 209,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Extensions\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "SistemadeNotas\\Extensions\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Extensions\\DependencyInjection.cs",
+              "RelativeToolTip": "SistemadeNotas\\Extensions\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:17:14.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AlunoService.cs",
+              "DocumentMoniker": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Services\\AlunoService.cs",
+              "RelativeDocumentMoniker": "SistemadeNotas\\Services\\AlunoService.cs",
+              "ToolTip": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Services\\AlunoService.cs",
+              "RelativeToolTip": "SistemadeNotas\\Services\\AlunoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:27:36.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAlunoService.cs",
+              "DocumentMoniker": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Services\\IAlunoService.cs",
+              "RelativeDocumentMoniker": "SistemadeNotas\\Services\\IAlunoService.cs",
+              "ToolTip": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Services\\IAlunoService.cs",
+              "RelativeToolTip": "SistemadeNotas\\Services\\IAlunoService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:27:04.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Nota.cs",
+              "DocumentMoniker": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\models\\Entities\\Nota.cs",
+              "RelativeDocumentMoniker": "SistemadeNotas\\models\\Entities\\Nota.cs",
+              "ToolTip": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\models\\Entities\\Nota.cs",
+              "RelativeToolTip": "SistemadeNotas\\models\\Entities\\Nota.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T18:13:20.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\models\\Entities\\Aluno.cs",
+              "RelativeDocumentMoniker": "SistemadeNotas\\models\\Entities\\Aluno.cs",
+              "ToolTip": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\models\\Entities\\Aluno.cs",
+              "RelativeToolTip": "SistemadeNotas\\models\\Entities\\Aluno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:43:58.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Data\\AplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SistemadeNotas\\Data\\AplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Data\\AplicationDbContext.cs",
+              "RelativeToolTip": "SistemadeNotas\\Data\\AplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T18:25:27.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Program.cs",
+              "RelativeDocumentMoniker": "SistemadeNotas\\Program.cs",
+              "ToolTip": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Program.cs*",
+              "RelativeToolTip": "SistemadeNotas\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T15:27:37.453Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 191,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RelatorioResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\models\\DTO\\RelatorioResponseDto.cs",
+              "RelativeDocumentMoniker": "SistemadeNotas\\models\\DTO\\RelatorioResponseDto.cs",
+              "ToolTip": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\models\\DTO\\RelatorioResponseDto.cs",
+              "RelativeToolTip": "SistemadeNotas\\models\\DTO\\RelatorioResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T13:45:20.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AlunosController.cs",
+              "DocumentMoniker": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Controllers\\AlunosController.cs",
+              "RelativeDocumentMoniker": "SistemadeNotas\\Controllers\\AlunosController.cs",
+              "ToolTip": "C:\\Users\\poder\\Documents\\Programacao\\Desafio-DTI-ProfessorAluno\\Backend\\SistemadeNotas\\SistemadeNotas\\Controllers\\AlunosController.cs",
+              "RelativeToolTip": "SistemadeNotas\\Controllers\\AlunosController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T12:11:22.206Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

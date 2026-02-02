@@ -1,0 +1,32 @@
+@import "tailwindcss";
+#root {
+  margin: 0 auto;
+  width: 100%;
+  color: #efedeb;
+  min-height: 100vh;
+  background: #161311;
+  /* background-image: url("Grid-PNG-Cutout-300x225.png");*/
+
+}
+
+/* Esconde as setinhas nativas do input*/
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+@layer components{
+  .Navbar {
+    @apply text-2xl font-bold leading-tight;
+  }
+  .Navbar i {
+    @apply text-3xl;
+  }
+
+}
