@@ -49,6 +49,8 @@ Email: admin@admin.com
 
 Senha: admin
 
+adicionar server - host: sistemadenotas-db
+username: postgres; password: postgres
 As migrations do banco de dados são aplicadas automaticamente na inicialização da API.
 
 # Premissas Assumidas
